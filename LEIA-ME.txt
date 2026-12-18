@@ -1,0 +1,29 @@
+QUEBRA-CABEÇA INFANTIL — PWA
+============================
+
+Arquivos
+  index.html              o jogo
+  manifest.webmanifest    nome, ícone e cores do app
+  sw.js                   guarda o jogo no aparelho para abrir sem internet
+  fonts/                  fonte Fredoka (licença em fonts/OFL.txt)
+  icons/                  ícones do app
+
+Publicar
+  Envie a PASTA INTEIRA (não só o index.html) para um site com https:
+  - Netlify Drop: app.netlify.com/drop  -> arraste a pasta
+  - GitHub Pages: envie os arquivos para um repositório e ative em Settings > Pages
+
+Instalar no tablet
+  Abra o endereço uma vez com internet e depois:
+  - iPad (Safari): botão Compartilhar > "Adicionar à Tela de Início"
+  - Android (Chrome): menu ⋮ > "Instalar app" (ou "Adicionar à tela inicial")
+  A partir daí o jogo abre pelo ícone, em tela cheia, mesmo sem internet.
+
+Atualizar
+  - Mudou só o index.html: publique de novo; o tablet pega a versão nova
+    na próxima vez que abrir com internet.
+  - Mudou fonte ou ícones: troque VERSION em sw.js (ex.: 'v1' -> 'v2') e publique.
+
+Fotos importadas
+  Ficam guardadas só no aparelho onde foram importadas; nada é enviado.
+  Desinstalar o app ou limpar os dados do navegador apaga as fotos.
